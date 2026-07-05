@@ -1,0 +1,23 @@
+print('For all people, if they are blond then they are westerners.\n')
+print('Negation: Exist a person such that it is blond and is not a westerners\n')
+print('Contrapositive: For all people, if they are not westerners then they are not blond\n')
+print('Converse: For all people, if they are westerners then they are blond\n')
+print('Inverse: For all people, if they are not blond then they are not westerners\n \n')
+
+print('For all students, if they study correctly then they have high score.\n')
+print('Negation: There is a student such that it studies correctly and do not have high score\n')
+print('Contrapositive: For all students, if they not have high score then they not study correctly\n')
+print('Converse: For all students, if they have high score then they study correctly\n')
+print('Inverse: For all students, if they not study correctly then they not have high scoren\n\n')
+
+print('For every mammal, if they live in the sea, they are either dolphins or whales.\n')
+print('Negation: There is a mammal such that it lives in the sea and are not either dolphins or whales.\n')
+print('Contrapositive: For every mammal, if they are not either dolphins or whales then they not live in the sea\n')
+print('Converse: For every mammal, if they are either dolphins or whales then they live in the sea\n')
+print('Inverse:For every mammal, if they not live in the sea then they are not either dolphins or whales\n\n')
+
+print('For every bird, if they don’t have wings and can swim then they are penguins.\n')
+print('Negation: There is a bird such that it does have wings and can swim and they are not penguins.\n')
+print('Contrapositive: For every bird, if they are not penguins then they have wings or can not swim\n')
+print('Converse: For every bird, if they are penguins then they don’t have wings and can swim\n')
+print('Inverse: For every bird, if they have wings or can not swim then they are not penguins')
